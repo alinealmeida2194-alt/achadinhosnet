@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-21 17:21:49 UTC",
+ "quando": "2026-12-21 23:45:21 UTC",
  "ok": false,
  "usuario": null,
  "tipo": null,
  "id_api": null,
  "id_cadastrado_confere": false,
- "erro": "Error validating access token: Session has expired on Sunday, 13-Dec-26 15:19:59 PST. The current time is Monday, 21-Dec-26 09:21:49 PST."
+ "erro": "Error validating access token: Session has expired on Sunday, 13-Dec-26 15:19:59 PST. The current time is Monday, 21-Dec-26 15:45:21 PST."
 }
